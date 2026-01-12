@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Draw a blue rectangle (canvas version)</title>
+  </head>
+  <body onload="main()">
+    <canvas id="example" width="400" height="400">
+      Please use a browser that supports "canvas"
+    </canvas>
+    <div>
+      <label>v1: </label>
+      <label>x</label><input id="input_v1_x" type="number">
+      <label>y</label><input id="input_v1_y" type="number">
+    </div>
+    <div>
+      <label>v2: </label>
+      <label>x</label><input id="input_v2_x" type="number">
+      <label>y</label><input id="input_v2_y" type="number">
+    </div>
+    <div style="margin-bottom: 20px">
+      <input id="input_draw" type="button" onclick="draw()" style="width: 50px;" value="Draw">
+    </div>
+    <div>
+      <label>Operation: </label><select id="select_operation">
+        <option value="add">Add</option>
+        <option value="sub">Subtract</option>
+        <option value="mul">Multiply</option>
+        <option value="div">Divide</option>
+        <option value="len">Magnitude</option>
+        <option value="nrm">Normalize</option>
+        <option value="ang">Angle Between</option>
+        <option value="area">Area</option>
+      </select>
+      <label>Scalar: </label><input id="input_scalar" type="number">
+    </div>
+    <div>
+      <input id="input_draw_math" type="button" onclick="drawMath()" style="width: 50px;" value="Draw">
+    </div>
+    <script src="lib/cuon-matrix-cse160.js"></script>
+    <script src="asg0.js"></script>
+  </body>
+</html>
